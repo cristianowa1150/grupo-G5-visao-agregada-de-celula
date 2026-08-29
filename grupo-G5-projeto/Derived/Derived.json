@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "run_id": "ue-tp-20260804-174422",
+    "prb_medio": 2.00,
+    "vazao_total_celula": 74.40,
+    "delay_medio": 55.25
+  },
+  "stress": {
+    "run_id": "ue-tp-20260804-174422",
+    "prb_medio": 97.33,
+    "vazao_total_celula": 4703025.11,
+    "delay_medio": 161.98
+  },
+  "recovery": {
+    "run_id": "ue-tp-20260804-174422",
+    "prb_medio": 2.95,
+    "vazao_total_celula": 172386.84,
+    "delay_medio": 78.85
+  }
+}

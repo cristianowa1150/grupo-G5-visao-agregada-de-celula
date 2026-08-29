@@ -1,0 +1,4 @@
+run_id,phase,prb_medio,vazao_total_celula,delay_medio
+ue-tp-20260804-174422,baseline,2.00,74.40,55.25
+ue-tp-20260804-174422,stress,97.33,4703025.11,161.98
+ue-tp-20260804-174422,recovery,2.95,172386.84,78.85
